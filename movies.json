@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "title": "Hereditary",
+    "releaseYear": "2018",
+    "subGenre": "Psychological",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/hereditary.jpg",
+    "synopsis": "할머니의 죽음 이후 한 가족에게 설명할 수 없는 사건들이 연달아 일어나고, 숨겨져 있던 가족의 비밀이 드러난다."
+  },
+  {
+    "id": 2,
+    "title": "The Conjuring",
+    "releaseYear": "2013",
+    "subGenre": "Supernatural",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/conjuring.jpg",
+    "synopsis": "외딴 농가로 이사 온 가족이 집에 깃든 악령에 시달리자, 초자연 현상 연구가 부부가 사건 해결에 나선다."
+  },
+  {
+    "id": 3,
+    "title": "Train to Busan",
+    "releaseYear": "2016",
+    "subGenre": "Zombie",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/busan.jpg",
+    "synopsis": "좀비 바이러스가 퍼진 가운데 부산행 KTX에 탑승한 승객들이 생존을 위해 필사의 사투를 벌인다."
+  },
+  {
+    "id": 4,
+    "title": "Scream",
+    "releaseYear": "1996",
+    "subGenre": "Slasher",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/scream.jpg",
+    "synopsis": "가면을 쓴 살인마가 마을의 고등학생들을 노리고, 공포 영화의 규칙을 아는 아이들이 정체를 추적한다."
+  },
+  {
+    "id": 5,
+    "title": "The Blair Witch Project",
+    "releaseYear": "1999",
+    "subGenre": "Found Footage",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/blairwitch.jpg",
+    "synopsis": "숲속 마녀 전설을 취재하러 떠난 영화학도 세 명이 남긴 영상 기록으로 구성된 다큐멘터리 형식의 공포."
+  }
+]
