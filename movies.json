@@ -1,7 +1,7 @@
 [
   {
     "id": 1,
-    "title": "Hereditary",
+    "title": "유전",
     "releaseYear": "2018",
     "subGenre": "Psychological",
     "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/hereditary.jpg",
@@ -9,7 +9,7 @@
   },
   {
     "id": 2,
-    "title": "The Conjuring",
+    "title": "컨저링",
     "releaseYear": "2013",
     "subGenre": "Supernatural",
     "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/conjuring.jpg",
@@ -17,7 +17,7 @@
   },
   {
     "id": 3,
-    "title": "Train to Busan",
+    "title": "부산행",
     "releaseYear": "2016",
     "subGenre": "Zombie",
     "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/busan.jpg",
@@ -25,7 +25,7 @@
   },
   {
     "id": 4,
-    "title": "Scream",
+    "title": "스크림",
     "releaseYear": "1996",
     "subGenre": "Slasher",
     "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/scream.jpg",
@@ -33,10 +33,170 @@
   },
   {
     "id": 5,
-    "title": "The Blair Witch Project",
+    "title": "블레어 윗치",
     "releaseYear": "1999",
     "subGenre": "Found Footage",
     "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/blairwitch.jpg",
     "synopsis": "숲속 마녀 전설을 취재하러 떠난 영화학도 세 명이 남긴 영상 기록으로 구성된 다큐멘터리 형식의 공포."
+  },
+  {
+    "id": 6,
+    "title": "곡성",
+    "releaseYear": "2016",
+    "subGenre": "Occult",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/wailing.jpg",
+    "synopsis": "낯선 외지인이 나타난 후 벌어지는 의문의 연쇄 사건들과 기이한 소문 속에서 경찰 종구가 딸을 지키기 위해 사투를 벌인다."
+  },
+  {
+    "id": 7,
+    "title": "곤지암",
+    "releaseYear": "2018",
+    "subGenre": "Found Footage",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/gonjiam.jpg",
+    "synopsis": "공포 체험 성지로 알려진 폐쇄된 정신병원에 들어간 7명의 유튜버들이 실시간 방송 중 기이하고 끔찍한 공포를 마주한다."
+  },
+  {
+    "id": 8,
+    "title": "겟 아웃",
+    "releaseYear": "2017",
+    "subGenre": "Psychological",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/getout.jpg",
+    "synopsis": "여자친구의 가족을 만나기 위해 외딴 저택을 방문한 흑인 남자가 친절함 뒤에 숨겨진 충격적인 비밀을 눈치채게 된다."
+  },
+  {
+    "id": 9,
+    "title": "콰이어트 플레이스",
+    "releaseYear": "2018",
+    "subGenre": "Creature",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/quietplace.jpg",
+    "synopsis": "소리를 내는 순간 공격해 오는 정체불명의 괴생명체들로부터 살아남기 위해 한 가족이 침묵 속에서 필사적으로 생존해 나간다."
+  },
+  {
+    "id": 10,
+    "title": "파묘",
+    "releaseYear": "2024",
+    "subGenre": "Occult",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/exhuma.jpg",
+    "synopsis": "거액의 돈을 받고 수상한 묘를 이장한 풍수사와 장의사, 무속인들에게 기이한 사건이 벌어지며 험한 것의 정체가 깨어난다."
+  },
+  {
+    "id": 11,
+    "title": "미드소마",
+    "releaseYear": "2019",
+    "subGenre": "Folk Horror",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/midsommar.jpg",
+    "synopsis": "90년에 한 번 열리는 한여름의 축제를 보기 위해 스웨덴의 외딴 마을을 방문한 친구들이 백야 속에서 기괴한 의식을 마주한다."
+  },
+  {
+    "id": 12,
+    "title": "장화, 홍련",
+    "releaseYear": "2003",
+    "subGenre": "Psychological",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/twosisters.jpg",
+    "synopsis": "오랜 요양을 마치고 외딴 집으로 돌아온 두 자매가 예민한 새엄마와 함께 지내면서 집 안의 기이한 환영과 비극적인 비밀에 다가간다."
+  },
+  {
+    "id": 13,
+    "title": "그것",
+    "releaseYear": "2017",
+    "subGenre": "Supernatural",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/it.jpg",
+    "synopsis": "아이들이 연쇄적으로 실종되는 마을에서 27년마다 깨어나 아이들의 공포를 먹고 사는 광대 페니와이즈에 맞서 소년들이 뭉친다."
+  },
+  {
+    "id": 14,
+    "title": "샤이닝",
+    "releaseYear": "1980",
+    "subGenre": "Psychological",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/shining.jpg",
+    "synopsis": "겨울 동안 폐쇄되는 외딴 산장 호텔의 관리인으로 들어간 소설가가 고립감과 호텔의 기운에 잠식되며 광기에 휩싸여 간다."
+  },
+  {
+    "id": 15,
+    "title": "인시디어스",
+    "releaseYear": "2010",
+    "subGenre": "Supernatural",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/insidious.jpg",
+    "synopsis": "새집으로 이사한 뒤 원인 불명의 혼수상태에 빠진 아들을 구하기 위해 아버지가 영혼의 세계로 들어가 악령들과 마주한다."
+  },
+  {
+    "id": 16,
+    "title": "에이리언",
+    "releaseYear": "1979",
+    "subGenre": "Sci-Fi Horror",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/alien.jpg",
+    "synopsis": "우주 화물선 노스트로모호 승무원들이 미지의 행성에서 구조 신호를 조사하다 우주선 내부로 침입한 치명적인 외계 생명체와 사투를 벌인다."
+  },
+  {
+    "id": 17,
+    "title": "기담",
+    "releaseYear": "2007",
+    "subGenre": "Supernatural",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/epitaph.jpg",
+    "synopsis": "1942년 경성의 안생병원을 배경으로 그곳에 모인 인물들이 겪는 세 가지 기이하고 슬픈 사랑과 공포의 이야기가 교차한다."
+  },
+  {
+    "id": 18,
+    "title": "링",
+    "releaseYear": "1998",
+    "subGenre": "Supernatural",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/ring.jpg",
+    "synopsis": "보면 일주일 뒤에 죽는다는 저주받은 비디오테이프를 본 기자가 아들의 목숨을 구하기 위해 저주의 근원을 추적한다."
+  },
+  {
+    "id": 19,
+    "title": "팔로우",
+    "releaseYear": "2014",
+    "subGenre": "Supernatural",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/itfollows.jpg",
+    "synopsis": "기묘한 저주에 걸린 뒤 오직 자신의 눈에만 보이는 정체불명의 존재에게 끊임없이 뒤쫓기게 된 소녀가 살아남기 위해 몸부림친다."
+  },
+  {
+    "id": 20,
+    "title": "28일 후",
+    "releaseYear": "2002",
+    "subGenre": "Zombie",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/28dayslater.jpg",
+    "synopsis": "분노 바이러스 유출로 폐허가 된 런던의 병원에서 28일 만에 깨어난 남자가 생존자들과 함께 안전한 곳을 찾아 떠난다."
+  },
+  {
+    "id": 21,
+    "title": "노이즈",
+    "releaseYear": "2024",
+    "subGenre": "Psychological",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/noise.jpg",
+    "synopsis": "층간소음으로 매일 시끄러운 아파트 단지에서 실종된 여동생을 찾아 나선 언니가 집 안팎을 둘러싼 기이한 소리와 불길한 비밀을 마주한다."
+  },
+  {
+    "id": 22,
+    "title": "살목지",
+    "releaseYear": "2025",
+    "subGenre": "Occult",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/salmokji.jpg",
+    "synopsis": "오래전부터 기이한 괴담이 전해 내려오는 외딴 저수지 살목지를 찾은 이들이 물속에 잠들어 있던 끔찍한 원혼과 저주에 휘말린다."
+  },
+  {
+    "id": 23,
+    "title": "웨폰",
+    "releaseYear": "2026",
+    "subGenre": "Supernatural",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/weapons.jpg",
+    "synopsis": "어느 날 밤 한 마을의 아이들이 동시에 흔적도 없이 사라지면서 마을 전체가 광기와 불신에 휩싸이고, 실종 뒤에 숨겨진 초자연적 위협이 드러난다."
+  },
+  {
+    "id": 24,
+    "title": "옵세션",
+    "releaseYear": "2025",
+    "subGenre": "Psychological",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/obsession.jpg",
+    "synopsis": "집착과 통제가 얽힌 위험한 관계 속에서 일상의 균열이 시작되고, 벗어날수록 더욱 깊어지는 심리적 압박과 공포가 주인공을 조여 온다."
+  },
+  {
+    "id": 25,
+    "title": "백룸",
+    "releaseYear": "2026",
+    "subGenre": "Found Footage",
+    "posterUrl": "https://raw.githubusercontent.com/USER/REPO/main/posters/backrooms.jpg",
+    "synopsis": "현실의 틈새로 떨어져 끝없이 이어지는 노란 벽지와 형광등 소음의 미로 공간 '백룸'에 갇힌 인물이 정체불명의 존재를 피해 출구를 찾아 헤맨다."
   }
 ]
